@@ -4,6 +4,6 @@
 - [Лабораторная работа 2](https://kreativ4.github.io/Programming/Labs/Lab2.pdf)
 - [Лабораторная работа 3](https://kreativ4.github.io/Programming/Labs/Lab3.docx)
 - [Лабораторная работа 4](https://kreativ4.github.io/Programming/Labs/Lab4.pdf)
-- [Лабораторная работа 5](https://kreativ4.github.io/Programming/Labs/Lab5.pdf)
+- [Лабораторная работа 5](https://kreativ4.github.io/Programming/Labs/ЛР5.pdf)
 - [Титульный лист для ЛР](https://kreativ4.github.io/Programming/Labs/First_page.docx)
 - [ДЗ](https://kreativ4.github.io/Programming/Labs/HomeWork.pdf)
